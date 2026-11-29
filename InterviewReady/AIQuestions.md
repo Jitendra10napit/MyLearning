@@ -39,4 +39,4 @@ Overall, it saves me time on boilerplate, tests and documentation, and lets me e
 The key message: **AI makes you faster, but you stay in control of design, quality and security.** For a lead or architect role, that's exactly what interviewers want to hear.
 
 
- ## Read Concept from document((https://github.com/Jitendra10napit/MyLearning/edit/main/AZ_AI/AI-Preparation-Notes.md))
+ ## Read Concept from document(([https://github.com/Jitendra10napit/MyLearning/edit/main/AZ_AI/AI-Preparation-Notes.md](https://github.com/Jitendra10napit/MyLearning/blob/main/AZ_AI/AI-Preparation-Notes.md))
