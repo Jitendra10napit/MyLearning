@@ -286,3 +286,20 @@ how do we setup api gateway
 
 pros and cons of cqrs
 what design pattern we have use in our app
+
+
+
+
+
+
+I’m Jitendra Napit, and I’m a Senior Software Engineering professional with over 13 years of experience in software development as mostly as Full stack engineer.
+My core expertise is in the Microsoft technology stack, particularly C#, .NET, ASP.NET Core, Web APIs, Azure, SQL Server, and modern frontend technologies like Angular and Vue.js. Over the years, 
+I have worked extensively on enterprise applications, microservices, distributed systems, cloud-native solutions, and performance and scalability improvements.
+
+I had been working for Nice Ltd. as Specialist software engineer where I have been invloved in end to end of software developement life cycle and My roles and responsibilities were not limited only development work and I work on solution design, HLD, LLD and technical decesions and API and microservices desing, azure services, code review, performance optimization and production troubleshooting and mentoring team members I also collaborate with different stakeholderss to understand requirements and convert them into scalable technical solutions.
+
+So Overall I would describe myself as Hands-on techincal leader who can work across the complete lifecyle from understanding the business problem and desiging the architecure to implelementation, deployment and production support.
+
+
+
+
