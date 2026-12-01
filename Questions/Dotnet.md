@@ -1,4 +1,4 @@
-. How does async and await work in C#? What problems can happen if you use .Result or .Wait() in an ASP.NET Core app?
+1. How does async and await work in C#? What problems can happen if you use .Result or .Wait() in an ASP.NET Core app?
 
 2. How does dependency injection work in ASP.NET Core? Explain the difference between Singleton, Scoped and Transient, and what goes wrong when you mix them.
 
