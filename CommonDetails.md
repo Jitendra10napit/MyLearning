@@ -32,3 +32,6 @@ RAG Application From Scratch: .NET Core, Angular & Azure AI
 https://github.com/sandeeppatil-newvision/RAGApplication/blob/main/RAG.API/Services/AzureAIService.cs
 https://github.com/sandeeppatil-newvision/RAGApplication.UI
 
+
+https://github.com/trevoirwilliams/VibeCast.Foundry.TeachingGuide/tree/section-04-ai-client-practice/.github
+
