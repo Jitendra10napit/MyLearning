@@ -35,3 +35,5 @@ https://github.com/sandeeppatil-newvision/RAGApplication.UI
 
 https://github.com/trevoirwilliams/VibeCast.Foundry.TeachingGuide/tree/section-04-ai-client-practice/.github
 
+
+https://github.com/github/awesome-copilot/tree/main/skills
